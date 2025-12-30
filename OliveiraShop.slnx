@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OliveiraShop/OliveiraShop.csproj" />
+  <Project Path="OliveriaShopAdmin/OliveriaShopAdmin.csproj" />
+</Solution>
